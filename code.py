@@ -24,7 +24,7 @@ def decode(text):
     )
 
 # Streamlit UI
-st.title("🔐 Alternate Letter Encoder/Decoder")
+st.title("🔐 Sean/Ishaan Code Encoder/Decoder")
 
 option = st.radio("Choose an option:", ["Encode", "Decode"])
 sentence = st.text_input("Enter your sentence:")
